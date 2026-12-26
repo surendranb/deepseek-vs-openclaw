@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T17:27:00.791177+00:00",
+  "updated_at": "2026-12-26T21:29:29.492641+00:00",
   "repositories": {
     "deepseek_harness": {
       "name": "deepseek-ai/deepseek-harness",
       "created_at": "2026-08-13",
-      "current_stars": 300662,
+      "current_stars": 300717,
       "daily_stars": [
         24150,
         85320,
@@ -141,13 +141,13 @@
         299281,
         299828,
         300341,
-        300662
+        300717
       ]
     },
     "openclaw": {
       "name": "openclaw/openclaw",
       "created_at": "2025-11-24",
-      "current_stars": 396855,
+      "current_stars": 396872,
       "daily_stars": [
         22,
         44,
@@ -546,7 +546,7 @@
         396684,
         396748,
         396809,
-        396855
+        396872
       ]
     }
   }
